@@ -1,117 +1,81 @@
-# 👋 Hey, I'm Ward Sbta!
+<div align="center">
 
-\<!-- Animated Header -->
+# Hi there, I'm Ward Sbta 👋
+### Data Analyst | SQL · Excel · Tableau · Python
 
-\<div align="center">
+📍 Jerusalem &nbsp;|&nbsp; 🎓 B.Tech in Computer Information Systems
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=200&section=header&text=WARD%20SBTA&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=DATA%20ANALYST%20%7C%20CIS&descSize=18&descAlignY=55](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,100:2563EB\&height=200\&section=header\&text=WARD%20SBTA\&fontSize=50\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=35\&desc=DATA%20ANALYST%20%7C%20CIS\&descSize=18\&descAlignY=55)" width="100%"/>
+![Profile Views](https://komarev.com/ghpvc/?username=ward-sbta&style=flat&color=orange&label=PROFILE+VIEWS)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ward.sbta@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ward-sbta-11a423343)
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Junior+Data+Analyst;Turning+Data+Into+Insights;SQL+%7C+Excel+%7C+Tableau+%7C+Python](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&duration=3000\&pause=1000\&color=3B82F6\&center=true\&vCenter=true\&width=600\&lines=Junior+Data+Analyst;Turning+Data+Into+Insights;SQL+%7C+Excel+%7C+Tableau+%7C+Python)" alt="Typing SVG" />
+</div>
 
-\</div>
+<hr></hr>
 
----
+![tools_I_use](https://img.shields.io/badge/-%F0%9F%9A%80%20Tools%20I%20use-orange)
+![semicolon](https://img.shields.io/badge/-%3A-orange)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
+![Python](https://img.shields.io/badge/Python-FFD43B?style=flat&logo=python&logoColor=darkgreen)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![Html](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![Css](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![AppSheet](https://img.shields.io/badge/AppSheet-4285F4?style=flat&logo=google&logoColor=white)
+![Git](https://img.shields.io/badge/GIT-E44C30?style=flat&logo=git&logoColor=white)
+![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat&logo=markdown&logoColor=white)
+![Vscode](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=flat&logo=visual%20studio%20code&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white)
 
-## 💫 About Me
+```python
+# tools_I_use organized
 
-I'm **Ward Wael Sbta**, an aspiring Data Analyst with a background in Computer Information Systems.
+class About(Me):
+    my_tools = {
+        "Data Analytics": ["SQL", "Advanced Excel", "Tableau"],
+        "Programming": ["Python (Beginner)", "PHP (Basic)"],
+        "Web": ["HTML", "CSS"],
+        "Low-Code": ["AppSheet"],
+        "Data Skills": ["Data Cleaning", "Dashboards", "Business Intelligence"],
+        "IT Support": ["Hardware", "Software Troubleshooting", "POS Systems"],
+        "Languages": ["Arabic (Native)", "Hebrew (Very Good)", "English (Very Good)"],
+    }
+```
 
-I'm passionate about data analytics, business intelligence, and transforming raw data into meaningful insights that support better decision-making.
+- 📊 I'm a **Data Analyst** (280-hour certificate, Tech Training College) looking for an entry-level role in **Data Analysis, IT Solutions or Automation**.
+- 🌱 I'm currently improving my **Python** and **SQL** skills.
+- 🛍️ I analyze real sales and inventory data in retail to help plan stock and reduce shortages.
+- 💬 Ask me about **Excel dashboards, data cleaning, or low-code apps**.
+- 📫 Reach me at **[ward.sbta@gmail.com](mailto:ward.sbta@gmail.com)**
+- ⚡ Fun fact: 80% of a data analyst's job is cleaning data. The other 20% is complaining about it.
 
-- 📊 Interested in Data Analytics & Business Intelligence.
-- 💻 Working with SQL, Excel, Tableau, and Python.
-- 🎓 Data Analytics Certificate – 280 Training Hours.
-- 🚀 Always learning and building new projects.
-- 🎯 Currently looking for opportunities to grow as a Data Analyst.
+<hr></hr>
 
----
+## 📁 Projects
 
-## 🛠️ Tech Stack
+| Project | Description | Tools |
+|---|---|---|
+| 📈 **Sales Data Analysis** | Analyzed retail datasets and built Advanced Excel dashboards to spot sales trends | Excel, Pivot Tables |
+| 👵 **Senior Assistance App** | Low-code app that supports elderly users in everyday tasks | AppSheet |
 
-\<div align="center">
+> 💡 Add a link for each project, e.g. `[View](https://github.com/ward-sbta/project-name)`
 
-### Data Analytics
+<div align="center">
 
-\<img src="[https://img.shields.io/badge/SQL-2563EB?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/SQL-2563EB?style=for-the-badge\&logo=postgresql\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Excel-16A34A?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-16A34A?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Tableau-1D4ED8?style=for-the-badge&logo=tableau&logoColor=white](https://img.shields.io/badge/Tableau-1D4ED8?style=for-the-badge\&logo=tableau\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>
+<hr></hr>
 
-### Development Tools
+<img src="https://github-readme-stats.vercel.app/api?username=ward-sbta&show_icons=true&theme=tokyonight" width="49%">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ward-sbta&layout=compact&theme=tokyonight" width="49%">
 
-\<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge\&logo=php\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/AppSheet-4285F4?style=for-the-badge&logo=google&logoColor=white](https://img.shields.io/badge/AppSheet-4285F4?style=for-the-badge\&logo=google\&logoColor=white)"/>
+<hr></hr>
 
-\</div>
+**Code Cycle**<br>
 
----
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Face%20with%20Spiral%20Eyes.png" width="10%" alt="Broken query!"/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Relieved%20Face.png" width="10%" alt="It's working!"/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Astonished%20Face.png" width="10%" alt="It's working but I don't know how!"/><br>
 
-## 📂 Featured Projects
-
-### 📈 1. Northwind Data Analysis
-
-**Tools:** SQL | Tableau
-
-- Analyzed business and sales data using SQL.
-- Explored revenue, profitability, and sales performance.
-- Created visualizations and dashboards using Tableau.
-- Identified business trends and potential growth opportunities.
-
-🔗 [View Project](https://github.com/YOUR_GITHUB_USERNAME/northwind-data-analysis)
-
-### 🏥 2. Elderly Care Assistance App
-
-**Tools:** AppSheet
-
-- Developed an application designed to support elderly people.
-- Medication and appointment reminders.
-- Emergency contact functionality.
-- Health tips and family communication features.
-
-🔗 [View Project](https://github.com/YOUR_GITHUB_USERNAME/elderly-care-app)
-
----
-
-## 📊 GitHub Statistics
-
-\<div align="center">
-
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3B82F6&icon_color=3B82F6&text_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=3B82F6\&icon_color=3B82F6\&text_color=FFFFFF)"/>
-
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3B82F6&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=3B82F6\&text_color=FFFFFF)"/>
-
-\<img width="90%" src="[https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=0D1117&ring=3B82F6&fire=3B82F6&currStreakLabel=3B82F6](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=3B82F6\&fire=3B82F6\&currStreakLabel=3B82F6)"/>
-
-\</div>
-
----
-
-## 🎓 Education & Certifications
-
-- **Computer Information Systems** – Al-Quds Open University.
-- **Data Analyst Certificate** – Tech Training College.
-- 280 Hours of Professional Training.
-
----
-
-## 🌍 Languages
-
-- Arabic – Native
-- English – Very Good
-- Hebrew – Very Good
-
----
-
-## 🤝 Let's Connect!
-
-\<div align="center">
-
-\<a href="mailto\:ward.sbta\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
-
-\<a href="[https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME](https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
-
-\<a href="[https://github.com/YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
-
-\<br/>\<br/>
-
-**"Turning Data Into Insights, One Query at a Time."** 💙
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:0F172A&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:2563EB,100:0F172A\&height=100\&section=footer)" width="100%"/>
-
-\</div>
+</div>
